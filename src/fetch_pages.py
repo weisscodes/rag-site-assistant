@@ -25,6 +25,7 @@ def clean_page(html):
         tag.decompose()
     title = content.h1.get_text(strip=True)
     text = markdownify(str(content), heading_style="ATX", strip=["a"])
+    text = text.rsplit("Last modified", 1)[0].strip()
     return title, text
 
 
