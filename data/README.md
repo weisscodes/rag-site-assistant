@@ -8,11 +8,11 @@
 
 ## Сторінки
 
-| Розділ | Тема |
-|---|---|
-| `company/operating-principles/` | принципи роботи компанії |
-| `communication/` | правила спілкування |
+| Розділ                                           | Тема                                |
+| ------------------------------------------------ | ----------------------------------- |
+| `company/operating-principles/`                  | принципи роботи компанії            |
+| `communication/`                                 | правила спілкування                 |
 | `company/culture/all-remote/non-linear-workday/` | асинхронна робота та гнучкий графік |
-| `company/culture/all-remote/meetings/` | онлайн-зустрічі |
-| `leadership/1-1/` | індивідуальні зустрічі з керівником |
-| `finance/expenses/` | відрядження та витрати |
+| `company/culture/all-remote/meetings/`           | онлайн-зустрічі                     |
+| `leadership/1-1/`                                | індивідуальні зустрічі з керівником |
+| `finance/expenses/`                              | відрядження та витрати              |

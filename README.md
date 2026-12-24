@@ -17,6 +17,20 @@ RAG (Retrieval-Augmented Generation) – підхід, за якого прог�
 
 Сторінки GitLab Handbook – відкритого довідника компанії GitLab. Для перевірки складається набір із 25 запитань із правильними відповідями.
 
+## Запуск
+
+Потрібні Python 3, [Ollama](https://ollama.com/) і відеокарта з 8 ГБ пам’яті.
+
+```powershell
+ollama pull qwen3:8b
+ollama pull bge-m3
+python -m venv .venv
+.venv\Scripts\python -m pip install -r requirements.txt
+.venv\Scripts\python src\fetch_pages.py
+.venv\Scripts\python src\build_index.py
+.venv\Scripts\python src\ask.py "Скільки GitLab відшкодовує за харчування у відрядженні на день?"
+```
+
 ## Структура репозиторію
 
 | Каталог        | Вміст                             |
@@ -33,6 +47,10 @@ RAG (Retrieval-Augmented Generation) – підхід, за якого прог�
 | M1. Постановка задачі та дані | 04.01.2027 | сформульовано гіпотези, опрацьовано 8–10 джерел, тексти сторінок очищено |
 | M2. Прототип RAG-системи      | 18.01.2027 | прототип відповідає на запитання та вказує сторінку-джерело              |
 | M3. Оцінювання та матеріали   | 01.02.2027 | обидва варіанти перевірено на 25 запитаннях, матеріали підготовлено      |
+
+## Ліцензія та використання ШІ
+
+Внесок штучного інтелекту описано в [AI_DISCLOSURE.md](AI_DISCLOSURE.md).
 
 ## Автор
 
