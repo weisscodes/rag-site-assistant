@@ -1,3 +1,8 @@
+# Модуль: src/fetch_pages.py
+# Авторський внесок (авторське право): код модуля, запуск,
+# виявлення недоступної сторінки – Еверетт М.М.
+# Внесок ШІ: рев’ю коду – Claude Opus 5.6.
+
 import json
 from datetime import date
 from pathlib import Path

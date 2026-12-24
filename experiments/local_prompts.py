@@ -1,3 +1,9 @@
+# Модуль: experiments/local_prompts.py
+# Авторський внесок (авторське право): код, запуск без інтернету,
+# перевірка відповідей – Еверетт М.М.
+# Внесок ШІ: рев’ю коду – Claude Opus 5.6.
+# Виклик ollama.chat – за прикладом із документації Ollama (ліцензія MIT).
+
 import json
 from pathlib import Path
 
